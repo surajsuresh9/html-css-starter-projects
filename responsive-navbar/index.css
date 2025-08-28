@@ -1,0 +1,129 @@
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Times New Roman', serif;
+        display: flex;
+        flex-direction: column;
+    }
+
+    header {
+        background-color: rgb(55, 55, 55);
+        color: white;
+        font-size: 1.1em;
+        margin-top: 0px;
+        padding: 20px;
+    }
+
+    main {
+        display: flex;
+        flex-direction: column;
+    }
+
+    header h1,
+    p {
+        margin: 0;
+    }
+
+    .color-strip {
+        display: flex;
+        width: 100%;
+    }
+
+    .color-strip .color p:hover {
+        cursor: pointer;
+    }
+
+    .color {
+        flex: 1;
+        height: 10px;
+        text-align: left;
+        padding-left: 10px;
+    }
+
+    .color h3 {
+        margin-bottom: 2px;
+    }
+
+    .color p {
+        display: inline-block;
+        margin-top: 0px;
+    }
+
+    .color1 {
+        background-color: #A4D266;
+        color: #A4D266;
+
+    }
+
+    .color2 {
+        background-color: #EF3724;
+        color: #EF3724;
+    }
+
+    .color3 {
+        background-color: #FFA61A;
+        color: #FFA61A;
+    }
+
+    .color4 {
+        background-color: #1AB1FF;
+        color: #1AB1FF;
+    }
+
+    .color5 {
+        background-color: #FC1DCF;
+        color: #FC1DCF;
+    }
+
+
+    .items {
+        margin-top: 60px;
+    }
+
+    .items ul {
+        margin: 0;
+        padding: 0;
+        gap: 10px;
+    }
+
+    .items ul {
+        display: none;
+        /* opacity: 0; */
+        /* transition: opacity 0.3s ease-in-out; */
+    }
+
+    .items ul.show {
+        display: flex;
+        opacity: 1;
+    }
+
+    .items li {
+        list-style: none;
+        padding: 10px;
+        font-size: 1.1em;
+    }
+
+    .items-1 ul {
+        background-color: #A4D266;
+        color: white;
+    }
+
+    .items-2 ul {
+        background-color: #EF3724;
+        color: white;
+    }
+
+    .items-3 ul {
+        background-color: #FFA61A;
+        color: white;
+    }
+
+    .items-4 ul {
+        background-color: #1AB1FF;
+        color: white;
+    }
+
+    .items-5 ul {
+        background-color: #FC1DCF;
+        color: white;
+    }

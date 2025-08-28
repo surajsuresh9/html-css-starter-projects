@@ -1,0 +1,117 @@
+body {
+    padding: 0;
+    margin: 0;
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 1.1em;
+    background-color: rgb(228, 228, 228);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 20px
+}
+
+header {
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(50, 50, 50);
+    color: white;
+}
+
+.title {
+    align-self: flex-start;
+    cursor: pointer;
+}
+
+.nav-bar {
+    align-self: flex-end;
+}
+
+ul {
+    display: flex;
+    flex: 2;
+    gap: 40px;
+    margin-right: auto;
+}
+
+li {
+    list-style: none;
+    padding: 10px;
+    cursor: pointer;
+    transition: transform 0.2s ease, color 0.2s ease;
+
+}
+
+li:hover {
+    transform: scale(1.2);
+    color: orange;
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    margin-top: 20px;
+    width: 250px;
+    aspect-ratio: 1;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    transition: transform 0.3s ease;
+    box-shadow: 5px 5px 15px hsl(0, 0%, 80%, 0.5);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+img {
+    width: 150px;
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+
+.product-name {
+    font-size: 0.9em;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.product-price {
+    font-size: 0.9em;
+    font-weight: bold;
+    color: rgb(33, 115, 167);
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 10px;
+    border: none;
+    background-color: hsl(120, 40%, 50%);
+}
+
+button:hover {
+    background-color: hsl(120, 40%, 40%);
+    color: white;
+    cursor: pointer;
+
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(50, 50, 50);
+    color: white;
+    padding: 20px;
+}
+
+footer a {
+    color: rgb(255, 255, 206);
+    padding-left: 10px;
+}

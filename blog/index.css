@@ -1,0 +1,57 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    font-size: 1.5rem;
+    padding: 0;
+    margin: 0;
+    overflow-x: hidden;
+    background-color: hsl(0, 0%, 90%);
+
+}
+
+header {
+    background-color: purple;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+}
+
+ul {
+    padding: 20px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+li {
+    list-style: none;
+    cursor: pointer;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+article {
+    margin: 20px 0;
+}
+
+.blog {
+    padding: 30px;
+    text-align: center;
+    background-color: white;
+    width: calc(100vw - 10%);
+}
+
+footer {
+    text-align: center;
+    color: white;
+    font-weight: 1.6em;
+    width: 100%;
+    background-color: purple;
+    padding: 20px 10px;
+}
